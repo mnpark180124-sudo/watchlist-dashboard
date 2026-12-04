@@ -1,12 +1,12 @@
 {
   "version": "night-sector-1",
-  "updatedAt": "2026-12-04T06:40:24.346666+09:00",
-  "updatedAtKST": "2026-12-04 06:40",
+  "updatedAt": "2026-12-04T20:09:38.362745+09:00",
+  "updatedAtKST": "2026-12-04 20:09",
   "markets": {
     "sox": {
       "ticker": "^SOX",
       "label": "반도체(SOX)",
-      "price": 10002.2939,
+      "price": 10002.29,
       "changeRate": 3.9,
       "sessionDate": "2026-12-03",
       "previousSessionDate": "2026-12-02",
