@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-10T22:09:21.154789+09:00",
+  "updatedAt": "2026-12-11T22:50:04.091879+09:00",
   "stocks": [
     {
       "name": "삼성전자",
       "code": "005930",
       "sector": "반도체/전자",
-      "price": 186700.0,
-      "change": 4300.0,
-      "changeRate": "2.36",
-      "riseFall": "상승",
+      "price": 179500.0,
+      "change": -7400.0,
+      "changeRate": "-3.96",
+      "riseFall": "하락",
       "week52High": 380000,
       "week52Low": 102700,
-      "targetPrice": 462857,
+      "targetPrice": 460952,
       "opinion": "매수",
       "volume": null,
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 256881,
-      "instNet": 31607,
-      "indivNet": -281279,
-      "investorTrendDate": "20261210",
+      "foreignNet": -5066851,
+      "instNet": -1142104,
+      "indivNet": 5994203,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 29.94,
@@ -31,7 +31,7 @@
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
       "shortSellingRatio": 0.05999755859375,
-      "shortSellingDate": "20261208",
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -42,7 +42,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -55,7 +55,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -64,22 +64,22 @@
       "name": "삼성전자우",
       "code": "005935",
       "sector": "반도체/전자",
-      "price": 157800.0,
-      "change": 6200.0,
-      "changeRate": "4.09",
-      "riseFall": "상승",
+      "price": 151000.0,
+      "change": -7700.0,
+      "changeRate": "-4.85",
+      "riseFall": "하락",
       "week52High": 243500,
       "week52Low": 79500,
-      "targetPrice": 462857,
+      "targetPrice": 460952,
       "opinion": "매수",
       "volume": null,
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -281089,
-      "instNet": -124839,
-      "indivNet": 246213,
-      "investorTrendDate": "20261210",
+      "foreignNet": -1382321,
+      "instNet": 4327,
+      "indivNet": 1428298,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 29.94,
@@ -90,7 +90,7 @@
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
       "shortSellingRatio": 0.300048828125,
-      "shortSellingDate": "20261208",
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -101,7 +101,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -114,7 +114,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -123,22 +123,22 @@
       "name": "SK하이닉스",
       "code": "000660",
       "sector": "반도체/전자",
-      "price": 1253000.0,
-      "change": 24000.0,
-      "changeRate": "1.95",
-      "riseFall": "상승",
+      "price": 1194000.0,
+      "change": -74000.0,
+      "changeRate": "-5.84",
+      "riseFall": "하락",
       "week52High": 3002000,
       "week52Low": 525000,
-      "targetPrice": 2959048,
+      "targetPrice": 2920952,
       "opinion": "매수",
       "volume": null,
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -410549,
-      "instNet": 84115,
-      "indivNet": -349415,
-      "investorTrendDate": "20261210",
+      "foreignNet": -803531,
+      "instNet": -201753,
+      "indivNet": 331009,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 45.95,
@@ -148,8 +148,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 0.04998779296875,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 0.07000732421875,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -160,7 +160,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -173,7 +173,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -182,10 +182,10 @@
       "name": "삼성SDI",
       "code": "006400",
       "sector": "2차전지",
-      "price": 473000.0,
-      "change": 10000.0,
-      "changeRate": "2.16",
-      "riseFall": "상승",
+      "price": 460000.0,
+      "change": -13000.0,
+      "changeRate": "-2.75",
+      "riseFall": "하락",
       "week52High": 820000,
       "week52Low": 259000,
       "targetPrice": 768429,
@@ -194,10 +194,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 355472,
-      "instNet": -328779,
-      "indivNet": -25999,
-      "investorTrendDate": "20261210",
+      "foreignNet": -1547,
+      "instNet": -52097,
+      "indivNet": 54635,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 79.27,
@@ -207,8 +207,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 1.4599609375,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 1.4501953125,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -219,7 +219,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -232,7 +232,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -241,10 +241,10 @@
       "name": "TIGER 코리아AI전기전자",
       "code": "0117V0",
       "sector": "반도체/전자",
-      "price": 14575.0,
-      "change": 310.0,
-      "changeRate": "2.17",
-      "riseFall": "상승",
+      "price": 13740.0,
+      "change": -835.0,
+      "changeRate": "-5.73",
+      "riseFall": "하락",
       "week52High": 32990,
       "week52Low": 10150,
       "targetPrice": null,
@@ -253,10 +253,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -7404,
-      "instNet": -19960,
-      "indivNet": 21492,
-      "investorTrendDate": "20261210",
+      "foreignNet": -41809,
+      "instNet": 104019,
+      "indivNet": -60111,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": null,
@@ -278,7 +278,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -300,10 +300,10 @@
       "name": "KODEX AI반도체",
       "code": "395160",
       "sector": "반도체/전자",
-      "price": 28630.0,
-      "change": 735.0,
-      "changeRate": "2.63",
-      "riseFall": "상승",
+      "price": 26395.0,
+      "change": -2235.0,
+      "changeRate": "-7.81",
+      "riseFall": "하락",
       "week52High": 64125,
       "week52Low": 15985,
       "targetPrice": null,
@@ -312,10 +312,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -44216,
-      "instNet": -43962,
-      "indivNet": 74730,
-      "investorTrendDate": "20261210",
+      "foreignNet": -96437,
+      "instNet": 3538,
+      "indivNet": 86738,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": null,
@@ -337,7 +337,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -359,10 +359,10 @@
       "name": "LIG디펜스앤에어로스페이스",
       "code": "079550",
       "sector": "방산/조선/기계",
-      "price": 425000.0,
-      "change": 12000.0,
-      "changeRate": "2.91",
-      "riseFall": "상승",
+      "price": 416500.0,
+      "change": -10000.0,
+      "changeRate": "-2.34",
+      "riseFall": "하락",
       "week52High": 1118000,
       "week52Low": 280000,
       "targetPrice": 665714,
@@ -371,10 +371,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -2909,
-      "instNet": -146301,
-      "indivNet": 149157,
-      "investorTrendDate": "20261210",
+      "foreignNet": -4183,
+      "instNet": 12156,
+      "indivNet": -7979,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 446.35,
@@ -385,7 +385,7 @@
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
       "shortSellingRatio": 0.09002685546875,
-      "shortSellingDate": "20261208",
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -396,7 +396,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -409,7 +409,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -418,10 +418,10 @@
       "name": "HD건설기계",
       "code": "267270",
       "sector": "방산/조선/기계",
-      "price": 82900.0,
-      "change": 600.0,
-      "changeRate": "0.73",
-      "riseFall": "상승",
+      "price": 80100.0,
+      "change": -2700.0,
+      "changeRate": "-3.26",
+      "riseFall": "하락",
       "week52High": 227000,
       "week52Low": 72200,
       "targetPrice": 144000,
@@ -430,10 +430,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 18263,
-      "instNet": -24590,
-      "indivNet": 7281,
-      "investorTrendDate": "20261210",
+      "foreignNet": 44404,
+      "instNet": -64332,
+      "indivNet": 21087,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 86.64,
@@ -444,7 +444,7 @@
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
       "shortSellingRatio": 0.09002685546875,
-      "shortSellingDate": "20261208",
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -455,7 +455,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -468,7 +468,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -477,10 +477,10 @@
       "name": "HD현대마린솔루션",
       "code": "443060",
       "sector": "방산/조선/기계",
-      "price": 192700.0,
-      "change": -600.0,
-      "changeRate": "-0.31",
-      "riseFall": "하락",
+      "price": 195600.0,
+      "change": 3700.0,
+      "changeRate": "1.93",
+      "riseFall": "상승",
       "week52High": 290500,
       "week52Low": 155900,
       "targetPrice": 293538,
@@ -489,10 +489,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -41022,
-      "instNet": 39322,
-      "indivNet": 1698,
-      "investorTrendDate": "20261210",
+      "foreignNet": -10241,
+      "instNet": 13158,
+      "indivNet": -2913,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 54.27,
@@ -502,8 +502,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 0.52001953125,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 0.509765625,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -514,7 +514,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -527,7 +527,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -536,22 +536,22 @@
       "name": "OCI홀딩스",
       "code": "010060",
       "sector": "태양광/화학",
-      "price": 183100.0,
-      "change": 500.0,
-      "changeRate": "0.27",
-      "riseFall": "상승",
+      "price": 174500.0,
+      "change": -9100.0,
+      "changeRate": "-4.96",
+      "riseFall": "하락",
       "week52High": 414000,
-      "week52Low": 99000,
+      "week52Low": 100300,
       "targetPrice": 360000,
       "opinion": "매수",
       "volume": null,
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 25203,
-      "instNet": -29324,
-      "indivNet": 4552,
-      "investorTrendDate": "20261210",
+      "foreignNet": 7611,
+      "instNet": -25999,
+      "indivNet": 18624,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 66.35,
@@ -561,8 +561,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 2.48046875,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 2.419921875,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -573,7 +573,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -586,7 +586,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -595,10 +595,10 @@
       "name": "OCI",
       "code": "456040",
       "sector": "태양광/화학",
-      "price": 57300.0,
-      "change": 200.0,
-      "changeRate": "0.35",
-      "riseFall": "상승",
+      "price": 54500.0,
+      "change": -2400.0,
+      "changeRate": "-4.22",
+      "riseFall": "하락",
       "week52High": 164600,
       "week52Low": 46300,
       "targetPrice": 90500,
@@ -607,10 +607,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 111805,
-      "instNet": -111967,
-      "indivNet": 202,
-      "investorTrendDate": "20261210",
+      "foreignNet": -15751,
+      "instNet": 4869,
+      "indivNet": 10861,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 95.38,
@@ -620,8 +620,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 0.35009765625,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 0.340087890625,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -632,7 +632,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -645,7 +645,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -654,10 +654,10 @@
       "name": "효성티앤씨",
       "code": "298020",
       "sector": "태양광/화학",
-      "price": 266500.0,
-      "change": 1000.0,
-      "changeRate": "0.38",
-      "riseFall": "상승",
+      "price": 265000.0,
+      "change": -2000.0,
+      "changeRate": "-0.75",
+      "riseFall": "하락",
       "week52High": 557000,
       "week52Low": 209500,
       "targetPrice": 428000,
@@ -666,10 +666,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 4203,
-      "instNet": -4918,
-      "indivNet": 612,
-      "investorTrendDate": "20261210",
+      "foreignNet": -641,
+      "instNet": 123,
+      "indivNet": 674,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 193.27,
@@ -679,8 +679,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 0.239990234375,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 0.25,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -691,7 +691,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -704,7 +704,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -713,9 +713,9 @@
       "name": "LS",
       "code": "006260",
       "sector": "전력/인프라",
-      "price": 231000.0,
-      "change": -1500.0,
-      "changeRate": "-0.65",
+      "price": 219500.0,
+      "change": -11500.0,
+      "changeRate": "-4.98",
       "riseFall": "하락",
       "week52High": 604000,
       "week52Low": 152200,
@@ -725,10 +725,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -33491,
-      "instNet": 41046,
-      "indivNet": -7056,
-      "investorTrendDate": "20261210",
+      "foreignNet": 94323,
+      "instNet": -89281,
+      "indivNet": -3790,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 225.47,
@@ -739,7 +739,7 @@
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
       "shortSellingRatio": 0.0,
-      "shortSellingDate": "20261208",
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -750,7 +750,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -763,7 +763,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -772,9 +772,9 @@
       "name": "삼성E&A",
       "code": "028050",
       "sector": "전력/인프라",
-      "price": 66900.0,
+      "price": 65600.0,
       "change": -700.0,
-      "changeRate": "-1.04",
+      "changeRate": "-1.06",
       "riseFall": "하락",
       "week52High": 70300,
       "week52Low": 23150,
@@ -784,10 +784,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 194825,
-      "instNet": -380710,
-      "indivNet": -70580,
-      "investorTrendDate": "20261210",
+      "foreignNet": -90576,
+      "instNet": -110353,
+      "indivNet": -50193,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 125.8,
@@ -798,7 +798,7 @@
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
       "shortSellingRatio": 0.09002685546875,
-      "shortSellingDate": "20261208",
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -809,7 +809,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -822,7 +822,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -831,10 +831,10 @@
       "name": "에이피알",
       "code": "278470",
       "sector": "바이오/뷰티",
-      "price": 302500.0,
-      "change": 13500.0,
-      "changeRate": "4.67",
-      "riseFall": "상승",
+      "price": 295500.0,
+      "change": -7000.0,
+      "changeRate": "-2.31",
+      "riseFall": "하락",
       "week52High": 475000,
       "week52Low": 210000,
       "targetPrice": 457708,
@@ -843,10 +843,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -5120,
-      "instNet": 20010,
-      "indivNet": -15218,
-      "investorTrendDate": "20261210",
+      "foreignNet": -29980,
+      "instNet": 21211,
+      "indivNet": 8637,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 73.11,
@@ -856,8 +856,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 1.400390625,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 1.4599609375,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -868,7 +868,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -881,7 +881,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -890,10 +890,10 @@
       "name": "한국콜마",
       "code": "161890",
       "sector": "바이오/뷰티",
-      "price": 140400.0,
-      "change": 6400.0,
-      "changeRate": "4.78",
-      "riseFall": "상승",
+      "price": 137400.0,
+      "change": -2700.0,
+      "changeRate": "-1.93",
+      "riseFall": "하락",
       "week52High": 171500,
       "week52Low": 60600,
       "targetPrice": 165762,
@@ -902,10 +902,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 3729,
-      "instNet": 36164,
-      "indivNet": -40753,
-      "investorTrendDate": "20261210",
+      "foreignNet": -4811,
+      "instNet": 2922,
+      "indivNet": 1713,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 107.38,
@@ -915,8 +915,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 0.68994140625,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 0.68017578125,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -927,7 +927,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -940,7 +940,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -949,10 +949,10 @@
       "name": "에스티팜",
       "code": "237690",
       "sector": "바이오/뷰티",
-      "price": 82700.0,
-      "change": 200.0,
-      "changeRate": "0.24",
-      "riseFall": "상승",
+      "price": 82100.0,
+      "change": -600.0,
+      "changeRate": "-0.73",
+      "riseFall": "하락",
       "week52High": 172100,
       "week52Low": 67100,
       "targetPrice": 150714,
@@ -961,10 +961,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 53573,
-      "instNet": -56373,
-      "indivNet": 2969,
-      "investorTrendDate": "20261210",
+      "foreignNet": 13678,
+      "instNet": -1618,
+      "indivNet": -7358,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 31.97,
@@ -974,8 +974,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 0.0200042724609375,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 0.04998779296875,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -986,7 +986,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -999,7 +999,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1008,22 +1008,22 @@
       "name": "감성코퍼레이션",
       "code": "036620",
       "sector": "바이오/뷰티",
-      "price": 3010.0,
-      "change": -50.0,
-      "changeRate": "-1.63",
+      "price": 2910.0,
+      "change": -95.0,
+      "changeRate": "-3.16",
       "riseFall": "하락",
       "week52High": 8470,
-      "week52Low": 2965,
+      "week52Low": 2875,
       "targetPrice": 5000,
       "opinion": "매수",
       "volume": null,
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 198669,
-      "instNet": -317813,
-      "indivNet": 120747,
-      "investorTrendDate": "20261210",
+      "foreignNet": 58335,
+      "instNet": -183216,
+      "indivNet": 75561,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 37.97,
@@ -1033,8 +1033,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 0.419921875,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 0.39990234375,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1045,7 +1045,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1058,7 +1058,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1067,9 +1067,9 @@
       "name": "두산퓨얼셀",
       "code": "336260",
       "sector": "에너지",
-      "price": 29600.0,
-      "change": -200.0,
-      "changeRate": "-0.67",
+      "price": 28300.0,
+      "change": -1200.0,
+      "changeRate": "-4.07",
       "riseFall": "하락",
       "week52High": 108900,
       "week52Low": 18230,
@@ -1079,10 +1079,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -1037079,
-      "instNet": 993210,
-      "indivNet": 55031,
-      "investorTrendDate": "20261210",
+      "foreignNet": -87856,
+      "instNet": 2573,
+      "indivNet": 85164,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 226.12,
@@ -1092,8 +1092,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 2.69921875,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 2.58984375,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1104,7 +1104,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1117,7 +1117,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1126,10 +1126,10 @@
       "name": "두산에너빌리티",
       "code": "034020",
       "sector": "에너지",
-      "price": 49950.0,
-      "change": 100.0,
-      "changeRate": "0.20",
-      "riseFall": "상승",
+      "price": 48500.0,
+      "change": -1450.0,
+      "changeRate": "-2.90",
+      "riseFall": "하락",
       "week52High": 139200,
       "week52Low": 38000,
       "targetPrice": 100429,
@@ -1138,10 +1138,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -164704,
-      "instNet": -291641,
-      "indivNet": 450064,
-      "investorTrendDate": "20261210",
+      "foreignNet": -70163,
+      "instNet": -198549,
+      "indivNet": 262593,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 129.1,
@@ -1151,8 +1151,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 1.66015625,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 1.650390625,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1163,7 +1163,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1176,7 +1176,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1185,10 +1185,10 @@
       "name": "SFA넥셀",
       "code": "222080",
       "sector": "에너지",
-      "price": 7420.0,
-      "change": 70.0,
-      "changeRate": "0.95",
-      "riseFall": "상승",
+      "price": 7130.0,
+      "change": -290.0,
+      "changeRate": "-3.91",
+      "riseFall": "하락",
       "week52High": 19880,
       "week52Low": 5690,
       "targetPrice": 10500,
@@ -1197,10 +1197,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 137564,
-      "instNet": -153948,
-      "indivNet": 16381,
-      "investorTrendDate": "20261210",
+      "foreignNet": 223610,
+      "instNet": -320242,
+      "indivNet": 96627,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 30.04,
@@ -1210,8 +1210,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 1.2998046875,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 1.3095703125,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1222,7 +1222,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1235,7 +1235,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1244,9 +1244,9 @@
       "name": "한농화성",
       "code": "011500",
       "sector": "태양광/화학",
-      "price": 13120.0,
-      "change": 350.0,
-      "changeRate": "2.74",
+      "price": 13140.0,
+      "change": 30.0,
+      "changeRate": "0.23",
       "riseFall": "상승",
       "week52High": 29450,
       "week52Low": 9250,
@@ -1256,10 +1256,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -35762,
-      "instNet": 3,
-      "indivNet": 34550,
-      "investorTrendDate": "20261210",
+      "foreignNet": -25383,
+      "instNet": 57,
+      "indivNet": 25326,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 36.68,
@@ -1270,7 +1270,7 @@
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
       "shortSellingRatio": 0.1199951171875,
-      "shortSellingDate": "20261208",
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1281,7 +1281,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1294,7 +1294,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1303,10 +1303,10 @@
       "name": "태광",
       "code": "023160",
       "sector": "기타",
-      "price": 23250.0,
-      "change": -350.0,
-      "changeRate": "-1.48",
-      "riseFall": "하락",
+      "price": 23400.0,
+      "change": 300.0,
+      "changeRate": "1.30",
+      "riseFall": "상승",
       "week52High": 56500,
       "week52Low": 17760,
       "targetPrice": 43000,
@@ -1315,10 +1315,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -1935,
-      "instNet": 1538,
-      "indivNet": 444,
-      "investorTrendDate": "20261210",
+      "foreignNet": 12643,
+      "instNet": -543,
+      "indivNet": -12100,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 10.63,
@@ -1328,8 +1328,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 1.1201171875,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 1.169921875,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1340,7 +1340,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1353,7 +1353,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1362,9 +1362,9 @@
       "name": "아이쓰리시스템",
       "code": "214430",
       "sector": "기타",
-      "price": 52500.0,
-      "change": -1600.0,
-      "changeRate": "-2.96",
+      "price": 52300.0,
+      "change": -900.0,
+      "changeRate": "-1.69",
       "riseFall": "하락",
       "week52High": 137900,
       "week52Low": 47350,
@@ -1374,10 +1374,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 238235,
-      "instNet": -310762,
-      "indivNet": 52479,
-      "investorTrendDate": "20261210",
+      "foreignNet": -392,
+      "instNet": -20119,
+      "indivNet": 16207,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 35.65,
@@ -1387,8 +1387,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 0.58984375,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 0.60009765625,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1399,7 +1399,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1412,7 +1412,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1421,10 +1421,10 @@
       "name": "포스코엠텍",
       "code": "009520",
       "sector": "기타",
-      "price": 12010.0,
-      "change": 0.0,
-      "changeRate": "0.00",
-      "riseFall": "보합",
+      "price": 11640.0,
+      "change": -330.0,
+      "changeRate": "-2.76",
+      "riseFall": "하락",
       "week52High": 23800,
       "week52Low": 8270,
       "targetPrice": null,
@@ -1433,10 +1433,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 109669,
-      "instNet": -133171,
-      "indivNet": 23302,
-      "investorTrendDate": "20261210",
+      "foreignNet": 37436,
+      "instNet": -60057,
+      "indivNet": 23365,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 35.84,
@@ -1446,8 +1446,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 1.23046875,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 1.2197265625,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1458,7 +1458,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1471,7 +1471,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1480,10 +1480,10 @@
       "name": "티엘비",
       "code": "356860",
       "sector": "기타",
-      "price": 45300.0,
-      "change": 1500.0,
-      "changeRate": "3.42",
-      "riseFall": "상승",
+      "price": 41800.0,
+      "change": -3100.0,
+      "changeRate": "-6.90",
+      "riseFall": "하락",
       "week52High": 143200,
       "week52Low": 19600,
       "targetPrice": 62091,
@@ -1492,10 +1492,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -768487,
-      "instNet": 855438,
-      "indivNet": -86795,
-      "investorTrendDate": "20261210",
+      "foreignNet": -127897,
+      "instNet": -123725,
+      "indivNet": 249343,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 95.41,
@@ -1505,8 +1505,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 0.580078125,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 0.56005859375,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1517,7 +1517,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1530,7 +1530,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1539,10 +1539,10 @@
       "name": "LG에너지솔루션",
       "code": "373220",
       "sector": "2차전지",
-      "price": 338000.0,
-      "change": 5500.0,
-      "changeRate": "1.65",
-      "riseFall": "상승",
+      "price": 335000.0,
+      "change": -5000.0,
+      "changeRate": "-1.47",
+      "riseFall": "하락",
       "week52High": 506000,
       "week52Low": 286000,
       "targetPrice": 507571,
@@ -1551,10 +1551,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 18152,
-      "instNet": 17634,
-      "indivNet": -35732,
-      "investorTrendDate": "20261210",
+      "foreignNet": 37418,
+      "instNet": -40000,
+      "indivNet": 2937,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 129.0,
@@ -1564,8 +1564,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 2.0390625,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 2.05078125,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1576,7 +1576,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1589,7 +1589,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1598,10 +1598,10 @@
       "name": "에코프로",
       "code": "086520",
       "sector": "2차전지",
-      "price": 74600.0,
-      "change": 400.0,
-      "changeRate": "0.54",
-      "riseFall": "상승",
+      "price": 71500.0,
+      "change": -3200.0,
+      "changeRate": "-4.28",
+      "riseFall": "하락",
       "week52High": 190000,
       "week52Low": 59800,
       "targetPrice": null,
@@ -1610,10 +1610,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 193925,
-      "instNet": -316443,
-      "indivNet": 122931,
-      "investorTrendDate": "20261210",
+      "foreignNet": -39289,
+      "instNet": -178562,
+      "indivNet": 217693,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 117.92,
@@ -1623,8 +1623,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 8.9765625,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 8.96875,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1635,7 +1635,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1648,7 +1648,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1657,10 +1657,10 @@
       "name": "포스코퓨처엠",
       "code": "003670",
       "sector": "2차전지",
-      "price": 188500.0,
-      "change": 4300.0,
-      "changeRate": "2.33",
-      "riseFall": "상승",
+      "price": 183900.0,
+      "change": -4500.0,
+      "changeRate": "-2.39",
+      "riseFall": "하락",
       "week52High": 304000,
       "week52Low": 114700,
       "targetPrice": 225150,
@@ -1669,10 +1669,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 27844,
-      "instNet": 12849,
-      "indivNet": -39496,
-      "investorTrendDate": "20261210",
+      "foreignNet": -24911,
+      "instNet": -11347,
+      "indivNet": 36335,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 102.65,
@@ -1682,8 +1682,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 4.19140625,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 4.2109375,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1694,7 +1694,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1707,7 +1707,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1716,9 +1716,9 @@
       "name": "KB금융",
       "code": "105560",
       "sector": "금융",
-      "price": 153600.0,
-      "change": -500.0,
-      "changeRate": "-0.32",
+      "price": 146300.0,
+      "change": -6900.0,
+      "changeRate": "-4.50",
       "riseFall": "하락",
       "week52High": 195900,
       "week52Low": 121400,
@@ -1728,10 +1728,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 217579,
-      "instNet": -259579,
-      "indivNet": 40800,
-      "investorTrendDate": "20261210",
+      "foreignNet": -39138,
+      "instNet": -239686,
+      "indivNet": 274838,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 1211.73,
@@ -1742,7 +1742,7 @@
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
       "shortSellingRatio": 0.01000213623046875,
-      "shortSellingDate": "20261208",
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1753,7 +1753,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1766,7 +1766,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1775,9 +1775,9 @@
       "name": "신한지주",
       "code": "055550",
       "sector": "금융",
-      "price": 92000.0,
-      "change": -700.0,
-      "changeRate": "-0.76",
+      "price": 86700.0,
+      "change": -4800.0,
+      "changeRate": "-5.25",
       "riseFall": "하락",
       "week52High": 116500,
       "week52Low": 74600,
@@ -1787,10 +1787,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -271725,
-      "instNet": 245933,
-      "indivNet": 25773,
-      "investorTrendDate": "20261210",
+      "foreignNet": -731244,
+      "instNet": 562742,
+      "indivNet": 162233,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 1201.94,
@@ -1801,7 +1801,7 @@
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
       "shortSellingRatio": 0.01000213623046875,
-      "shortSellingDate": "20261208",
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1812,7 +1812,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1825,7 +1825,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1834,9 +1834,9 @@
       "name": "하나금융지주",
       "code": "086790",
       "sector": "금융",
-      "price": 125700.0,
-      "change": -1000.0,
-      "changeRate": "-0.79",
+      "price": 115800.0,
+      "change": -9700.0,
+      "changeRate": "-7.73",
       "riseFall": "하락",
       "week52High": 146400,
       "week52Low": 91000,
@@ -1846,10 +1846,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": 189642,
-      "instNet": -231442,
-      "indivNet": 42416,
-      "investorTrendDate": "20261210",
+      "foreignNet": -207256,
+      "instNet": -194674,
+      "indivNet": 397054,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 1377.89,
@@ -1859,8 +1859,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 0.1700439453125,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 0.199951171875,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1871,7 +1871,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1884,7 +1884,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1893,10 +1893,10 @@
       "name": "현대차",
       "code": "005380",
       "sector": "자동차",
-      "price": 276500.0,
-      "change": 2000.0,
-      "changeRate": "0.73",
-      "riseFall": "상승",
+      "price": 274000.0,
+      "change": -4000.0,
+      "changeRate": "-1.44",
+      "riseFall": "하락",
       "week52High": 787000,
       "week52Low": 240500,
       "targetPrice": 481667,
@@ -1905,10 +1905,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -1165,
-      "instNet": -66448,
-      "indivNet": 68652,
-      "investorTrendDate": "20261210",
+      "foreignNet": -208035,
+      "instNet": 224975,
+      "indivNet": -15263,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 188.95,
@@ -1918,8 +1918,8 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": 1.2900390625,
-      "shortSellingDate": "20261208",
+      "shortSellingRatio": 1.26953125,
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1930,7 +1930,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -1943,7 +1943,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -1952,10 +1952,10 @@
       "name": "기아",
       "code": "000270",
       "sector": "자동차",
-      "price": 98100.0,
-      "change": 100.0,
-      "changeRate": "0.10",
-      "riseFall": "상승",
+      "price": 98200.0,
+      "change": 0.0,
+      "changeRate": "0.00",
+      "riseFall": "보합",
       "week52High": 212500,
       "week52Low": 83800,
       "targetPrice": 154750,
@@ -1964,10 +1964,10 @@
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -99164,
-      "instNet": 50738,
-      "indivNet": 49674,
-      "investorTrendDate": "20261210",
+      "foreignNet": -159088,
+      "instNet": 201160,
+      "indivNet": -42664,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 61.76,
@@ -1978,7 +1978,7 @@
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
       "shortSellingRatio": 0.01000213623046875,
-      "shortSellingDate": "20261208",
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -1989,7 +1989,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -2002,7 +2002,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
@@ -2011,22 +2011,22 @@
       "name": "현대모비스",
       "code": "012330",
       "sector": "자동차",
-      "price": 385500.0,
-      "change": 9000.0,
-      "changeRate": "2.39",
-      "riseFall": "상승",
+      "price": 381000.0,
+      "change": -1000.0,
+      "changeRate": "-0.26",
+      "riseFall": "하락",
       "week52High": 822000,
       "week52Low": 286000,
-      "targetPrice": 587917,
+      "targetPrice": 583333,
       "opinion": "매수",
       "volume": null,
       "avgVolume20": null,
       "volumeRatio": null,
       "supportLine": null,
-      "foreignNet": -24325,
-      "instNet": 34931,
-      "indivNet": -10184,
-      "investorTrendDate": "20261210",
+      "foreignNet": -57610,
+      "instNet": 21048,
+      "indivNet": 39400,
+      "investorTrendDate": "20261211",
       "flowSource": "Naver 투자자별 매매동향",
       "flowStatus": "ok",
       "debtRatio": 43.05,
@@ -2037,7 +2037,7 @@
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
       "shortSellingRatio": 0.0,
-      "shortSellingDate": "20261208",
+      "shortSellingDate": "20261209",
       "shortSellingStatus": "ok",
       "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
@@ -2048,7 +2048,7 @@
         "flow": {
           "ok": true,
           "source": "Naver 투자자별 매매동향",
-          "date": "20261210",
+          "date": "20261211",
           "status": "ok"
         },
         "financial": {
@@ -2061,7 +2061,7 @@
         "short": {
           "ok": true,
           "status": "ok",
-          "date": "20261208",
+          "date": "20261209",
           "message": "KRX 시장단위 잔고비중"
         }
       }
