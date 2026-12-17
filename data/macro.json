@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-17T13:48:41.275923+09:00",
+  "updatedAt": "2026-12-17T20:21:25.238976+09:00",
   "nextEarningsEstimate": "2027-02-15",
   "kospi": {
-    "price": 5123.4,
-    "change": 83.71,
-    "changeRate": 1.66
+    "price": 5153.66,
+    "change": 113.97,
+    "changeRate": 2.26
   },
   "kosdaq": {
-    "price": 737.55,
-    "change": 5.03,
-    "changeRate": 0.69
+    "price": 743.46,
+    "change": 10.94,
+    "changeRate": 1.49
   },
   "usdkrw": {
-    "price": 1348.38,
-    "change": 7.49,
-    "changeRate": 0.56
+    "price": 1345.02,
+    "change": 4.13,
+    "changeRate": 0.31
   },
   "nasdaq": {
     "price": 23448.5,
@@ -27,9 +27,9 @@
     "changeRate": 5.99
   },
   "vix": {
-    "price": 23.77,
-    "change": -1.63,
-    "changeRate": -6.42
+    "price": 21.96,
+    "change": -1.81,
+    "changeRate": -7.61
   },
   "us10y": {
     "price": 4.89,
