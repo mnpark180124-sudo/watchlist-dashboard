@@ -1,15 +1,15 @@
 {
   "version": "night-sector-1",
-  "updatedAt": "2026-12-17T11:39:14.505303+09:00",
-  "updatedAtKST": "2026-12-17 11:39",
+  "updatedAt": "2026-12-18T10:37:40.417714+09:00",
+  "updatedAtKST": "2026-12-18 10:37",
   "markets": {
     "sox": {
       "ticker": "^SOX",
       "label": "반도체(SOX)",
-      "price": 9369.9297,
-      "changeRate": 5.99,
-      "sessionDate": "2026-12-16",
-      "previousSessionDate": "2026-12-15",
+      "price": 10180.0342,
+      "changeRate": 8.65,
+      "sessionDate": "2026-12-17",
+      "previousSessionDate": "2026-12-16",
       "ok": true
     },
     "technology": {
@@ -96,19 +96,19 @@
     "nasdaq": {
       "ticker": "^IXIC",
       "label": "NASDAQ",
-      "price": 23448.498,
-      "changeRate": 1.48,
-      "sessionDate": "2026-12-16",
-      "previousSessionDate": "2026-12-15",
+      "price": 24420.1758,
+      "changeRate": 4.14,
+      "sessionDate": "2026-12-17",
+      "previousSessionDate": "2026-12-16",
       "ok": true
     },
     "sp500": {
       "ticker": "^GSPC",
       "label": "S&P 500",
-      "price": 6974.0801,
-      "changeRate": 1.17,
-      "sessionDate": "2026-12-16",
-      "previousSessionDate": "2026-12-15",
+      "price": 7196.6001,
+      "changeRate": 3.19,
+      "sessionDate": "2026-12-17",
+      "previousSessionDate": "2026-12-16",
       "ok": true
     }
   },
