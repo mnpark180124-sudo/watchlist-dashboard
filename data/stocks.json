@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:15:45.711955+09:00",
+  "updatedAt": "2026-12-25T13:47:09.143403+09:00",
   "stocks": [
     {
       "name": "삼성전자",
@@ -30,10 +30,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.029998779296875,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -53,10 +53,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -89,10 +89,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.27001953125,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -112,10 +112,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -148,10 +148,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.0,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -171,10 +171,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -207,10 +207,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 1.400390625,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -230,10 +230,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -384,10 +384,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.08001708984375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -407,10 +407,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -443,10 +443,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.05999755859375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -466,10 +466,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -502,10 +502,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.72998046875,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -525,10 +525,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -561,10 +561,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 2.279296875,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -584,10 +584,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -620,10 +620,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.1300048828125,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -643,10 +643,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -679,10 +679,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.08001708984375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -702,10 +702,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -738,10 +738,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.01000213623046875,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -761,10 +761,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -797,10 +797,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.09002685546875,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -820,10 +820,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -856,10 +856,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 1.6396484375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -879,10 +879,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -915,10 +915,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.3798828125,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -938,10 +938,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -974,10 +974,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.04998779296875,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -997,10 +997,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1033,10 +1033,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.239990234375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1056,10 +1056,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1092,10 +1092,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 4.0703125,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1115,10 +1115,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1151,10 +1151,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 1.599609375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1174,10 +1174,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1210,10 +1210,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 1.0,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1233,10 +1233,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1269,10 +1269,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.2099609375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1292,10 +1292,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1328,10 +1328,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 1.08984375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1351,10 +1351,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1387,10 +1387,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.08001708984375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1410,10 +1410,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1446,10 +1446,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 1.0400390625,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1469,10 +1469,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1505,10 +1505,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 1.2802734375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1528,10 +1528,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1564,10 +1564,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 2.099609375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1587,10 +1587,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1623,10 +1623,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 8.6328125,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1646,10 +1646,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1682,10 +1682,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 4.19140625,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1705,10 +1705,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1741,10 +1741,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.029998779296875,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1764,10 +1764,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1800,10 +1800,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.01000213623046875,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1823,10 +1823,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1859,10 +1859,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.04998779296875,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1882,10 +1882,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1918,10 +1918,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 1.41015625,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -1941,10 +1941,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -1977,10 +1977,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.0200042724609375,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -2000,10 +2000,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     },
@@ -2036,10 +2036,10 @@
       "financialStatus": "ok",
       "financialMethod": "api-explicit-debtRatio+api-explicit-roe",
       "financialMessage": "정상",
-      "shortSellingRatio": null,
-      "shortSellingDate": null,
-      "shortSellingStatus": "failed",
-      "shortSellingMessage": "데이터 없음",
+      "shortSellingRatio": 0.1700439453125,
+      "shortSellingDate": "20261222",
+      "shortSellingStatus": "ok",
+      "shortSellingMessage": "KRX 시장단위 잔고비중",
       "dataCollection": {
         "price": {
           "ok": true,
@@ -2059,10 +2059,10 @@
           "message": "정상"
         },
         "short": {
-          "ok": false,
-          "status": "failed",
-          "date": null,
-          "message": "데이터 없음"
+          "ok": true,
+          "status": "ok",
+          "date": "20261222",
+          "message": "KRX 시장단위 잔고비중"
         }
       }
     }
