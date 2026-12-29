@@ -21349,6 +21349,356 @@
       "nextDayReturn": -3.69,
       "marketReturn": -2.05,
       "excessReturn": -1.64
+    },
+    {
+      "date": "2026-12-30",
+      "code": "005930",
+      "name": "삼성전자",
+      "prevDate": "2026-12-29",
+      "prevScore": 82.4,
+      "nextDayReturn": 0.73,
+      "marketReturn": 1.93,
+      "excessReturn": -1.2
+    },
+    {
+      "date": "2026-12-30",
+      "code": "005935",
+      "name": "삼성전자우",
+      "prevDate": "2026-12-29",
+      "prevScore": 81.8,
+      "nextDayReturn": -1.63,
+      "marketReturn": 1.93,
+      "excessReturn": -3.56
+    },
+    {
+      "date": "2026-12-30",
+      "code": "000660",
+      "name": "SK하이닉스",
+      "prevDate": "2026-12-29",
+      "prevScore": 84.3,
+      "nextDayReturn": 3.31,
+      "marketReturn": 1.93,
+      "excessReturn": 1.38
+    },
+    {
+      "date": "2026-12-30",
+      "code": "006400",
+      "name": "삼성SDI",
+      "prevDate": "2026-12-29",
+      "prevScore": 71.5,
+      "nextDayReturn": 11.72,
+      "marketReturn": 1.93,
+      "excessReturn": 9.79
+    },
+    {
+      "date": "2026-12-30",
+      "code": "0117V0",
+      "name": "TIGER 코리아AI전기전자",
+      "prevDate": "2026-12-29",
+      "prevScore": 55.2,
+      "nextDayReturn": 6.27,
+      "marketReturn": 1.93,
+      "excessReturn": 4.34
+    },
+    {
+      "date": "2026-12-30",
+      "code": "395160",
+      "name": "KODEX AI반도체",
+      "prevDate": "2026-12-29",
+      "prevScore": 55.2,
+      "nextDayReturn": 1.56,
+      "marketReturn": 1.93,
+      "excessReturn": -0.37
+    },
+    {
+      "date": "2026-12-30",
+      "code": "079550",
+      "name": "LIG디펜스앤에어로스페이스",
+      "prevDate": "2026-12-29",
+      "prevScore": 73.4,
+      "nextDayReturn": 2.6,
+      "marketReturn": 1.93,
+      "excessReturn": 0.67
+    },
+    {
+      "date": "2026-12-30",
+      "code": "267270",
+      "name": "HD건설기계",
+      "prevDate": "2026-12-29",
+      "prevScore": 77.6,
+      "nextDayReturn": 6.06,
+      "marketReturn": 1.93,
+      "excessReturn": 4.13
+    },
+    {
+      "date": "2026-12-30",
+      "code": "443060",
+      "name": "HD현대마린솔루션",
+      "prevDate": "2026-12-29",
+      "prevScore": 73.4,
+      "nextDayReturn": 0.73,
+      "marketReturn": 1.93,
+      "excessReturn": -1.2
+    },
+    {
+      "date": "2026-12-30",
+      "code": "010060",
+      "name": "OCI홀딩스",
+      "prevDate": "2026-12-29",
+      "prevScore": 72.6,
+      "nextDayReturn": 18.85,
+      "marketReturn": 1.93,
+      "excessReturn": 16.92
+    },
+    {
+      "date": "2026-12-30",
+      "code": "456040",
+      "name": "OCI",
+      "prevDate": "2026-12-29",
+      "prevScore": 74.6,
+      "nextDayReturn": 4.25,
+      "marketReturn": 1.93,
+      "excessReturn": 2.32
+    },
+    {
+      "date": "2026-12-30",
+      "code": "298020",
+      "name": "효성티앤씨",
+      "prevDate": "2026-12-29",
+      "prevScore": 74.9,
+      "nextDayReturn": -1.05,
+      "marketReturn": 1.93,
+      "excessReturn": -2.98
+    },
+    {
+      "date": "2026-12-30",
+      "code": "006260",
+      "name": "LS",
+      "prevDate": "2026-12-29",
+      "prevScore": 72.3,
+      "nextDayReturn": 5.38,
+      "marketReturn": 1.93,
+      "excessReturn": 3.45
+    },
+    {
+      "date": "2026-12-30",
+      "code": "028050",
+      "name": "삼성E&A",
+      "prevDate": "2026-12-29",
+      "prevScore": 63.2,
+      "nextDayReturn": 4.83,
+      "marketReturn": 1.93,
+      "excessReturn": 2.9
+    },
+    {
+      "date": "2026-12-30",
+      "code": "278470",
+      "name": "에이피알",
+      "prevDate": "2026-12-29",
+      "prevScore": 77.7,
+      "nextDayReturn": 3.92,
+      "marketReturn": 1.93,
+      "excessReturn": 1.99
+    },
+    {
+      "date": "2026-12-30",
+      "code": "161890",
+      "name": "한국콜마",
+      "prevDate": "2026-12-29",
+      "prevScore": 68.9,
+      "nextDayReturn": 0.0,
+      "marketReturn": 1.93,
+      "excessReturn": -1.93
+    },
+    {
+      "date": "2026-12-30",
+      "code": "237690",
+      "name": "에스티팜",
+      "prevDate": "2026-12-29",
+      "prevScore": 81.1,
+      "nextDayReturn": 2.59,
+      "marketReturn": 1.93,
+      "excessReturn": 0.66
+    },
+    {
+      "date": "2026-12-30",
+      "code": "036620",
+      "name": "감성코퍼레이션",
+      "prevDate": "2026-12-29",
+      "prevScore": 79.8,
+      "nextDayReturn": -0.17,
+      "marketReturn": 1.93,
+      "excessReturn": -2.1
+    },
+    {
+      "date": "2026-12-30",
+      "code": "336260",
+      "name": "두산퓨얼셀",
+      "prevDate": "2026-12-29",
+      "prevScore": 67.1,
+      "nextDayReturn": 8.83,
+      "marketReturn": 1.93,
+      "excessReturn": 6.9
+    },
+    {
+      "date": "2026-12-30",
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "prevDate": "2026-12-29",
+      "prevScore": 73.5,
+      "nextDayReturn": 6.27,
+      "marketReturn": 1.93,
+      "excessReturn": 4.34
+    },
+    {
+      "date": "2026-12-30",
+      "code": "222080",
+      "name": "SFA넥셀",
+      "prevDate": "2026-12-29",
+      "prevScore": 73.1,
+      "nextDayReturn": 7.35,
+      "marketReturn": 1.93,
+      "excessReturn": 5.42
+    },
+    {
+      "date": "2026-12-30",
+      "code": "011500",
+      "name": "한농화성",
+      "prevDate": "2026-12-29",
+      "prevScore": 59.6,
+      "nextDayReturn": 7.34,
+      "marketReturn": 1.93,
+      "excessReturn": 5.41
+    },
+    {
+      "date": "2026-12-30",
+      "code": "023160",
+      "name": "태광",
+      "prevDate": "2026-12-29",
+      "prevScore": 77.4,
+      "nextDayReturn": 1.4,
+      "marketReturn": 1.93,
+      "excessReturn": -0.53
+    },
+    {
+      "date": "2026-12-30",
+      "code": "214430",
+      "name": "아이쓰리시스템",
+      "prevDate": "2026-12-29",
+      "prevScore": 70.8,
+      "nextDayReturn": 6.77,
+      "marketReturn": 1.93,
+      "excessReturn": 4.84
+    },
+    {
+      "date": "2026-12-30",
+      "code": "009520",
+      "name": "포스코엠텍",
+      "prevDate": "2026-12-29",
+      "prevScore": 57.1,
+      "nextDayReturn": 3.8,
+      "marketReturn": 1.93,
+      "excessReturn": 1.87
+    },
+    {
+      "date": "2026-12-30",
+      "code": "356860",
+      "name": "티엘비",
+      "prevDate": "2026-12-29",
+      "prevScore": 68.2,
+      "nextDayReturn": 7.63,
+      "marketReturn": 1.93,
+      "excessReturn": 5.7
+    },
+    {
+      "date": "2026-12-30",
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "prevDate": "2026-12-29",
+      "prevScore": 60.1,
+      "nextDayReturn": 3.68,
+      "marketReturn": 1.93,
+      "excessReturn": 1.75
+    },
+    {
+      "date": "2026-12-30",
+      "code": "086520",
+      "name": "에코프로",
+      "prevDate": "2026-12-29",
+      "prevScore": 50.0,
+      "nextDayReturn": 7.51,
+      "marketReturn": 1.93,
+      "excessReturn": 5.58
+    },
+    {
+      "date": "2026-12-30",
+      "code": "003670",
+      "name": "포스코퓨처엠",
+      "prevDate": "2026-12-29",
+      "prevScore": 60.3,
+      "nextDayReturn": 6.08,
+      "marketReturn": 1.93,
+      "excessReturn": 4.15
+    },
+    {
+      "date": "2026-12-30",
+      "code": "105560",
+      "name": "KB금융",
+      "prevDate": "2026-12-29",
+      "prevScore": 72.6,
+      "nextDayReturn": 0.63,
+      "marketReturn": 1.93,
+      "excessReturn": -1.3
+    },
+    {
+      "date": "2026-12-30",
+      "code": "055550",
+      "name": "신한지주",
+      "prevDate": "2026-12-29",
+      "prevScore": 72.6,
+      "nextDayReturn": 1.39,
+      "marketReturn": 1.93,
+      "excessReturn": -0.54
+    },
+    {
+      "date": "2026-12-30",
+      "code": "086790",
+      "name": "하나금융지주",
+      "prevDate": "2026-12-29",
+      "prevScore": 70.8,
+      "nextDayReturn": 1.51,
+      "marketReturn": 1.93,
+      "excessReturn": -0.42
+    },
+    {
+      "date": "2026-12-30",
+      "code": "005380",
+      "name": "현대차",
+      "prevDate": "2026-12-29",
+      "prevScore": 70.5,
+      "nextDayReturn": 2.6,
+      "marketReturn": 1.93,
+      "excessReturn": 0.67
+    },
+    {
+      "date": "2026-12-30",
+      "code": "000270",
+      "name": "기아",
+      "prevDate": "2026-12-29",
+      "prevScore": 76.1,
+      "nextDayReturn": 0.37,
+      "marketReturn": 1.93,
+      "excessReturn": -1.56
+    },
+    {
+      "date": "2026-12-30",
+      "code": "012330",
+      "name": "현대모비스",
+      "prevDate": "2026-12-29",
+      "prevScore": 73.5,
+      "nextDayReturn": 3.83,
+      "marketReturn": 1.93,
+      "excessReturn": 1.9
     }
   ]
 }
