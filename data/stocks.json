@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:52:41.264118+09:00",
+  "updatedAt": "2026-12-31T14:09:34.624833+09:00",
   "stocks": [
     {
       "name": "삼성전자",
@@ -11,7 +11,7 @@
       "riseFall": "하락",
       "week52High": 380000,
       "week52Low": 111600,
-      "targetPrice": 456190,
+      "targetPrice": 450000,
       "opinion": "매수",
       "volume": null,
       "avgVolume20": null,
@@ -70,7 +70,7 @@
       "riseFall": "하락",
       "week52High": 243500,
       "week52Low": 89200,
-      "targetPrice": 456190,
+      "targetPrice": 450000,
       "opinion": "매수",
       "volume": null,
       "avgVolume20": null,
@@ -129,7 +129,7 @@
       "riseFall": "하락",
       "week52High": 3002000,
       "week52Low": 647000,
-      "targetPrice": 2920952,
+      "targetPrice": 2868571,
       "opinion": "매수",
       "volume": null,
       "avgVolume20": null,
@@ -1486,7 +1486,7 @@
       "riseFall": "하락",
       "week52High": 143200,
       "week52Low": 19600,
-      "targetPrice": 62091,
+      "targetPrice": 62909,
       "opinion": "매수",
       "volume": null,
       "avgVolume20": null,
