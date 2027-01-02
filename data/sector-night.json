@@ -1,12 +1,12 @@
 {
   "version": "night-sector-1",
-  "updatedAt": "2027-01-01T11:59:41.399229+09:00",
-  "updatedAtKST": "2027-01-01 11:59",
+  "updatedAt": "2027-01-02T11:48:37.824171+09:00",
+  "updatedAtKST": "2027-01-02 11:48",
   "markets": {
     "sox": {
       "ticker": "^SOX",
       "label": "반도체(SOX)",
-      "price": 9339.9209,
+      "price": 9339.9199,
       "changeRate": -1.6,
       "sessionDate": "2026-12-31",
       "previousSessionDate": "2026-12-30",
@@ -96,7 +96,7 @@
     "nasdaq": {
       "ticker": "^IXIC",
       "label": "NASDAQ",
-      "price": 24493.168,
+      "price": 24493.1699,
       "changeRate": -0.96,
       "sessionDate": "2026-12-31",
       "previousSessionDate": "2026-12-30",
